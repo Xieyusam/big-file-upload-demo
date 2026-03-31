@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+.venv/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+frontend/dist/
+frontend/build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Upload files (optional - comment out if you want to track uploaded files)
+uploads/files/*
+uploads/chunks/*
+uploads/hash_map.json
+
+# Keep upload directories but ignore contents
+!uploads/files/.gitkeep
+!uploads/chunks/.gitkeep
+
+# Test coverage
+.coverage
+htmlcov/
+*.cover
+.pytest_cache/
+
+# Logs
+*.log
+
+# claude
+.claude/
